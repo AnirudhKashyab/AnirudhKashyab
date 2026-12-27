@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="92" viewBox="0 0 1000 92">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7c3aed"/><stop offset=".48" stop-color="#c084fc"/><stop offset="1" stop-color="#38bdf8"/>
+ </linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="5" y="6" width="990" height="80" rx="12" fill="#100b20" stroke="url(#g)" stroke-width="3"/>
+<path d="M22 24h55 M22 24v44 M978 24h-55 M978 24v44" stroke="#d8b4fe" stroke-width="3" fill="none"/>
+<text x="42" y="56" font-family="Verdana,Arial,sans-serif" font-size="30" font-weight="bold" fill="#f3e8ff" filter="url(#glow)">CURRENT QUESTS</text>
+<text x="958" y="54" text-anchor="end" font-family="Verdana,Arial,sans-serif" font-size="18" letter-spacing="2" fill="#67e8f9">ACTIVE MISSIONS</text>
+</svg>
